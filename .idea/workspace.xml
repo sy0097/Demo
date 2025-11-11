@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6b856577-5525-4f17-aa36-5525633a2b7b" name="Changes" comment="Initial commit">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/a.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,8 +36,8 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;git@github.com:/sy0097/New1.git&quot;,
-    &quot;accountId&quot;: &quot;09c4d57b-cd4c-4eed-bf78-618ff08a2fc1&quot;
+    &quot;url&quot;: &quot;git@github.com:sy0097/Demo.git&quot;,
+    &quot;accountId&quot;: &quot;44477f2f-3781-4473-b341-6d17c25644ad&quot;
   }
 }</component>
   <component name="ProblemsViewState">
@@ -81,6 +80,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/61084250/IdeaProjects/Demo&quot;,
     &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/61084250/IdeaProjects/Demo/src/Main.java&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
@@ -93,10 +93,9 @@
       <command value="git" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.Stack_Demo">
-    <configuration name="Genric" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Genric" />
-      <module name="Demo" />
+  <component name="RunManager" selected="Application.Arraylist_Size">
+    <configuration name="Arraylist_Size" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Arraylist_Size" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -131,11 +130,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Arraylist_Size" />
         <item itemvalue="Application.Stack_Demo" />
         <item itemvalue="Application.Stack_notes" />
         <item itemvalue="Application.Sort" />
         <item itemvalue="Application.Linked_list" />
-        <item itemvalue="Application.Genric" />
       </list>
     </recent_temporary>
   </component>
